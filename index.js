@@ -13,8 +13,9 @@ const server = express()
 //make server use cors and parse JSON , router
 server.use(cors())
 server.use(express.json())
-server.use(router)
 server.use('/uploads',express.static('./uploads'))
+server.use(router)
+
 
 
 //create PORT
